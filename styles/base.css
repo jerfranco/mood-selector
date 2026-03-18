@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+#mood-selector {
+  width: 10%;
+  text-align: center;
+  border: none;
+  appearance: none;
+}
